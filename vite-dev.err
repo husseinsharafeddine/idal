@@ -1,0 +1,74 @@
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\husse\Downloads\play\IDAL Calculator\src\data\locations.js as it exceeds the max of 500KB.
+[2m1:38:12 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/utils/eligibilityEngine.js (resolved id: C:/Users/husse/Downloads/play/IDAL Calculator/src/utils/eligibilityEngine.js) in C:/Users/husse/Downloads/play/IDAL Calculator/src/pages/ResultsPage.jsx. Does the file exist?
+[2m1:38:12 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/pages/ResultsPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m1:40:02 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/pages/ResultsPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:13:12 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/pages/ResultsPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m2:20:48 PM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mTypeError[22m: Cannot read properties of undefined (reading 'map')
+[39m > map src/pages/ResultsPage.jsx:135:13
+    133 |            <span>Status</span>
+    134 |          </div>
+    135 |          {rows.map((row) => (
+        |               ^
+    136 |            <ThresholdRow {...row} key={row.requirement} />
+    137 |          ))}
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+[2m2:20:48 PM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ThresholdExplanation> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[BABEL] Note: The code generator has deoptimised the styling of C:\Users\husse\Downloads\play\IDAL Calculator\src\data\locations.js as it exceeds the max of 500KB.
+[2m9:24:54 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ZoneMap.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:25:49 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ZoneMap.css. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:36:43 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: [BabelError] C:\Users\husse\Downloads\play\IDAL Calculator\src\data\lebanonBoundary.js: Unexpected token (7:12)
+
+[0m [90m 5 |[39m   type[33m:[39m [32m'Feature'[39m[33m,[39m
+ [90m 6 |[39m   properties[33m:[39m { name[33m:[39m [32m'Lebanon'[39m }[33m,[39m
+[31m[1m>[22m[39m[90m 7 |[39m   geometry[33m:[39m [33m,[39m
+ [90m   |[39m             [31m[1m^[22m[39m
+ [90m 8 |[39m }
+ [90m 9 |[39m[0m
+[2m9:36:43 AM[22m [31m[1m[vite][22m[39m [31mInternal server error: [BabelError] C:\Users\husse\Downloads\play\IDAL Calculator\src\data\lebanonBoundary.js: Unexpected token (7:12)
+
+[0m [90m 5 |[31m   type[33m:[31m [32m'Feature'[31m[33m,[31m
+ [90m 6 |[31m   properties[33m:[31m { name[33m:[31m [32m'Lebanon'[31m }[33m,[31m
+[31m[1m>[22m[31m[90m 7 |[31m   geometry[33m:[31m [33m,[31m
+ [90m   |[31m             [31m[1m^[22m[31m
+ [90m 8 |[31m }
+ [90m 9 |[31m[0m[39m
+[2m9:36:43 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ZoneMap.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:37:12 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] SyntaxError: The requested module '/src/data/lebanonBoundary.js?t=1778654232128' does not provide an export named 'lebanonBoundary'
+[2m9:37:12 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/ZoneMap.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:59:37 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [31m[Unhandled error] [1mReferenceError[22m: LEBANON_BOUNDS is not defined
+[39m > LEBANON_BOUNDS src/components/ZoneMap.jsx:222:21
+    220 |            className="zone-map-leaflet"
+    221 |            doubleClickZoom
+    222 |            maxBounds={LEBANON_BOUNDS}
+        |                       ^
+    223 |            maxBounds={LEBANON_DISPLAY_BOUNDS}
+    224 |            maxBoundsViscosity={1}
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:25904:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:7662:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10166:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:11778:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:871:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:17641:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:17469:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:17450:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:16583:34
+
+[2m9:59:37 AM[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mAn error occurred in the <ZoneMap> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+[2m10:23:12 AM[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/Header.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
